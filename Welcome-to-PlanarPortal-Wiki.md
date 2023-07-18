@@ -82,6 +82,6 @@ In order to foster an inclusive and welcoming community, we have established the
 
     * Conflict Resolution: In case of conflicts or disagreements, address them respectfully and seek resolution through open and honest communication. If needed, reach out to the project maintainer for assistance.
 
-# By participating in this project, you agree to abide by the above Code of Conduct. Instances of behavior violating the Code of Conduct may be addressed by the project maintainer, resulting in appropriate actions, which may include warnings, temporary or permanent bans, or other measures deemed necessary.
+By participating in this project, you agree to abide by the above Code of Conduct. Instances of behavior violating the Code of Conduct may be addressed by the project maintainer, resulting in appropriate actions, which may include warnings, temporary or permanent bans, or other measures deemed necessary.
 
 Thank you for considering contributing to PlanarPortal! Together, we can make this project an incredible resource for card game enthusiasts.
